@@ -50,7 +50,7 @@
     "@rsbuild/plugin-sass": "^2.0.1",
     "@rslib/core": "^1.0.4",
     "concurrently": "^10.0.7",
-    "eslint": "^10.14.0",
+    "eslint": "^10.15.0",
     "eslint-plugin-prettier": "^5.5.7",
     "postcss-discard-duplicates": "^9.0.7",
     "prettier": "^3.10.1",
