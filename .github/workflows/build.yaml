@@ -97,8 +97,8 @@ jobs:
         uses: chromaui/action@be7717762c5efa8c59c1e51b7ee173ae9968aa73 # v18.15.5
         with:
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
-          buildScriptName: "build"
-          workingDir: "apps/storybook"
+          buildScriptName: build
+          workingDir: apps/storybook
           onlyChanged: true
           zip: true
           skip: "@(renovate/**|dependabot/**)"
@@ -145,7 +145,7 @@ jobs:
           name: sonar-reports
 
       - name: SonarCloud Scan
-        uses: SonarSource/sonarqube-scan-action@d209202bc7d53ff1cc128f7f907dac145c9d6ae9 # v8.3
+        uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
