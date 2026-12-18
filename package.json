@@ -30,7 +30,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@pplancq/commitlint-config": "^4.0.12",
-    "@pplancq/nx-release-plugin": "^1.0.10",
+    "@pplancq/nx-release-plugin": "^2.0.0",
     "@pplancq/prettier-config": "^5.0.5",
     "concurrently": "^10.0.7",
     "husky": "^9.1.7",
